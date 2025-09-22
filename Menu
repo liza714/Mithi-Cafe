@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mithi Cafe Menu</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F3F4F6;
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item-image {
+            width: 80px;
+            height: 80px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-4xl">
+
+        <!-- Header Section -->
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Mithi Cafe</h1>
+            <p class="mt-2 text-xl font-light text-gray-600">Taste the difference, scan the code.</p>
+        </header>
+
+        <!-- Menu Section -->
+        <section class="grid grid-cols-1 gap-8">
+            <!-- Drinks Menu -->
+            <div class="bg-white p-6 rounded-3xl shadow-lg border border-gray-200">
+                <h2 class="text-3xl font-bold text-center text-gray-900 mb-6">Drinks Menu</h2>
+                <div class="space-y-6">
+                    
+                    <!-- Milk Tea -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Milk Tea</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Brown Sugar" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Brown Sugar</h4>
+                                        <span class="text-xl font-bold text-green-600">P105</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Matcha" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Matcha</h4>
+                                        <span class="text-xl font-bold text-green-600">P105</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Wintermelon" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Wintermelon</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Thai" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Thai</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Caramel" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Caramel</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Dark Choco" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Dark Choco</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Vanilla" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Vanilla</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Honeydew" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Honeydew</h4>
+                                        <span class="text-xl font-bold text-green-600">P105</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fruit Tea -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Fruit Tea</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Kiwi Fruit Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Kiwi</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Strawberry Fruit Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Strawberry</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Blueberry Fruit Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Blueberry</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Green Apple Fruit Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Green Apple</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Lychee Fruit Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Lychee</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Specials -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Specials</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Passion Fruit Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Passion Fruit Tea</h4>
+                                        <span class="text-xl font-bold text-green-600">P125</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cookies & Cream" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Cookies & Cream</h4>
+                                        <span class="text-xl font-bold text-green-600">P125</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Mango Milk Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Mango Milk Tea</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Strawberry Milk Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Strawberry Milk Tea</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Blueberry Milk Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Blueberry Milk Tea</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cheesecake Milk Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Cheesecake Milk Tea</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Lychee Yogurt" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Lychee Yogurt</h4>
+                                        <span class="text-xl font-bold text-green-600">P135</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sakura Yogurt" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Sakura Yogurt</h4>
+                                        <span class="text-xl font-bold text-green-600">P135</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Add-ons -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Add-ons</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex justify-between items-center space-x-4">
+                                <h4 class="text-lg font-medium">Pearl</h4>
+                                <span class="text-xl font-bold text-green-600">P15</span>
+                            </div>
+                            <div class="flex justify-between items-center space-x-4">
+                                <h4 class="text-lg font-medium">Nata</h4>
+                                <span class="text-xl font-bold text-green-600">P15</span>
+                            </div>
+                            <div class="flex justify-between items-center space-x-4">
+                                <h4 class="text-lg font-medium">Popping Boba</h4>
+                                <span class="text-xl font-bold text-green-600">P25</span>
+                            </div>
+                            <div class="flex justify-between items-center space-x-4">
+                                <h4 class="text-lg font-medium">Cheesecake Mix</h4>
+                                <span class="text-xl font-bold text-green-600">P30</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cheesecake Series -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Cheesecake Series</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Matcha Cheesecake" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Matcha Cheesecake</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Salted Caramel Cheesecake" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Salted Caramel Cheesecake</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Wintermelon Cheesecake" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Wintermelon Cheesecake</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Dark Choco Cheesecake" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Dark Choco Cheesecake</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Honeydew Cheesecake" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Honeydew Cheesecake</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frappe -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Frappe</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Matcha Frappe" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Matcha Frappe</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Honeydew Frappe" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Honeydew Frappe</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Dark Choco Frappe" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Dark Choco Frappe</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Wintermelon Frappe" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Wintermelon Frappe</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Hazelnut Frappe" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Hazelnut Frappe</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P150</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Caramel Frappe" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Caramel Frappe</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P150</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cookies & Cream Frappe" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Cookies & Cream Frappe</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P150</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Biscoff Frappe" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Biscoff Frappe</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P150</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frappuccino -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Frappuccino</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Mocha Frappuccino" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Mocha</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P150</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Salted Caramel Frappuccino" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Salted Caramel</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P150</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Shortbread Frappuccino" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Shortbread</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P150</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Coffee -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Coffee</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Brewed Coffee" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Brewed Coffee + Creamer</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P85</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P120</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Brewed Coffee" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Brewed Coffee + Milk</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P85</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P110</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cafe Americano" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Cafe Americano</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P90</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P115</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cafe Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Cafe Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P95</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P120</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cappuccino" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Cappuccino</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P95</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P120</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cafe Mocha" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Cafe Mocha</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P100</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P125</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Shortbread Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Shortbread Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P105</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Hazelnut Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Hazelnut Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P105</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Caramel Macchiato" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Caramel Macchiato</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P105</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Creamy Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Creamy Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P100</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P125</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sea Salt Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Sea Salt Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P100</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P125</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Spanish Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Spanish Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P105</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Dalgona Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Dalgona Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P105</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Caramel Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Caramel Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P105</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="White Mocha Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">White Mocha Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P105</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P130</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Extras -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Extras</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Vanilla Syrup" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Vanilla Syrup</h4>
+                                        <span class="text-xl font-bold text-green-600">P25</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Hazelnut Syrup" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Hazelnut Syrup</h4>
+                                        <span class="text-xl font-bold text-green-600">P25</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Espresso Shot" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Espresso Shot</h4>
+                                        <span class="text-xl font-bold text-green-600">P30</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Caramel Sauce" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Caramel Sauce</h4>
+                                        <span class="text-xl font-bold text-green-600">P25</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Chocolate Sauce" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Chocolate Sauce</h4>
+                                        <span class="text-xl font-bold text-green-600">P25</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="White Mocha Sauce" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">White Mocha Sauce</h4>
+                                        <span class="text-xl font-bold text-green-600">P25</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Coffee Jelly" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Coffee Jelly</h4>
+                                        <span class="text-xl font-bold text-green-600">P20</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fruit Shakes -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Fruit Shakes</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Strawberry Shake" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Strawberry (seasonal)</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P110</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P135</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Melon Shake" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Melon (seasonal)</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P110</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P135</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Mango Shake" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Mango (seasonal)</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">16oz: <span class="text-base font-bold text-green-600">P110</span></p>
+                                        <p class="text-sm font-light text-gray-500">22oz: <span class="text-base font-bold text-green-600">P135</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Soda -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Soda</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Strawberry Soda" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Strawberry</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Green Apple Soda" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Green Apple</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Tropical Blue Soda" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Tropical Blue</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Non-coffee -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Non-coffee</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Calamansi Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Calamansi Tea</h4>
+                                        <span class="text-xl font-bold text-green-600">P85</span>
+                                    </div>
+                                    <p class="text-sm text-gray-500">Hot 12oz</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Honey Citron Tea" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Honey Citron Tea</h4>
+                                        <div class="text-right">
+                                            <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P85</span></p>
+                                            <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P110</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Hot Choco" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Hot Choco</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                    <p class="text-sm text-gray-500">Hot 12oz</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Strawberry Milk" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Strawberry Milk</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                    <p class="text-sm text-gray-500">Iced 16oz</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Blueberry Milk" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Blueberry Milk</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                    <p class="text-sm text-gray-500">Iced 16oz</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Matcha Latte" class="menu-item-image">
+                                <div class="flex-1 flex justify-between items-center mb-1">
+                                    <h4 class="text-lg font-medium">Matcha Latte</h4>
+                                    <div class="text-right">
+                                        <p class="text-sm font-light text-gray-500">Hot 12oz: <span class="text-base font-bold text-green-600">P110</span></p>
+                                        <p class="text-sm font-light text-gray-500">Iced 16oz: <span class="text-base font-bold text-green-600">P135</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Choco-Hazelnut" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Choco-Hazelnut</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                    <p class="text-sm text-gray-500">Iced 16oz</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Cocoa Milk" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Cocoa Milk</h4>
+                                        <span class="text-xl font-bold text-green-600">P130</span>
+                                    </div>
+                                    <p class="text-sm text-gray-500">Iced 16oz</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Food Menu -->
+            <div class="bg-white p-6 rounded-3xl shadow-lg border border-gray-200">
+                <h2 class="text-3xl font-bold text-center text-gray-900 mb-6">Food Menu</h2>
+                <div class="space-y-6">
+                    
+                    <!-- Croffles -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Croffles</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="Plain Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Plain</h4>
+                                        <span class="text-xl font-bold text-green-600">P80</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="Chocolate Cream Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Chocolate Cream</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="Matcha Alcapone Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Matcha Alcapone</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="Nutella Alcapone Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Nutella Alcapone</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="Oreo Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Oreo</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="Biscoff Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Biscoff</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="Banana Nutella Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Banana Nutella</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffle" alt="S'mores Croffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">S'mores</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Croffles" alt="Croffles in a Box" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Croffles in a Box (4pcs)</h4>
+                                        <span class="text-xl font-bold text-green-600">P350</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sweet Treat -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Sweet Treat</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Oreo Graham Cake" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Oreo Graham Cake</h4>
+                                        <span class="text-xl font-bold text-green-600">P150</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="S'mores Dip" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">S'mores Dip</h4>
+                                        <span class="text-xl font-bold text-green-600">P180</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Banana Split" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Banana Split</h4>
+                                        <span class="text-xl font-bold text-green-600">P160</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Waffle -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Waffle</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Waffle" alt="Honey Cinnamon Waffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Honey Cinnamon Waffle</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Waffle" alt="Banana Choco Waffle" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Banana Choco Waffle</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pica Pica -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Pica Pica</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Fries" alt="Fries - Plain" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Fries - Plain</h4>
+                                        <span class="text-xl font-bold text-green-600">P90</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Dumplings" alt="Dumplings" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Dumplings (12pcs)</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Fries" alt="Fries - Cheese" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Fries - Cheese</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Fries" alt="Fries - Sour Cream" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Fries - Sour Cream</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Fries" alt="Kamote Fries" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Kamote Fries</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Nuggets" alt="Nuggets" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Nuggets (Street Food)</h4>
+                                        <span class="text-xl font-bold text-green-600">P120</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Food" alt="Street Foods" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Street Foods</h4>
+                                        <span class="text-xl font-bold text-green-600">P100</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Chicken" alt="Chicken Shanghai" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Chicken Shanghai</h4>
+                                        <span class="text-xl font-bold text-green-600">P150</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Calamares" alt="Calamares" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Calamares</h4>
+                                        <span class="text-xl font-bold text-green-600">P180</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Nuggets" alt="Chicken Nuggets & Fries" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Chicken Nuggets & Fries</h4>
+                                        <span class="text-xl font-bold text-green-600">P190</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Nachos" alt="Nachos" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Nachos</h4>
+                                        <span class="text-xl font-bold text-green-600">P160</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pasta -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Pasta</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Spaghetti" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Spaghetti</h4>
+                                        <span class="text-xl font-bold text-green-600">P110</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Carbonara" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Carbonara</h4>
+                                        <span class="text-xl font-bold text-green-600">P110</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pesto" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Pesto</h4>
+                                        <span class="text-xl font-bold text-green-600">P110</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Carbonara" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Add-on:1 Fried Chicken</h4>
+                                        <span class="text-xl font-bold text-green-600">P70</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Salad -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Salad</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Honey Vinaigrette Salad
+" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Honey Vinaigrette Salad
+</h4>
+                                        <span class="text-xl font-bold text-green-600">P119</span>
+                                    </div>
+                                </div>
+                            </div>
+                           
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Chicken Caesar Salad
+" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Chicken Caesar Salad
+</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Kani Salad
+" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Kani Salad
+</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+<!-- Ramyun -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Ramyun</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Mild" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Mild</h4>
+                                        <span class="text-xl font-bold text-green-600">P110</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Spicy" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Spicy</h4>
+                                        <span class="text-xl font-bold text-green-600">P110</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pesto" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Add-ons:</h4>
+                                        <span class="text-xl font-bold text-green-600">P10</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Carbonara" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Add-on:1 Fried Chicken</h4>
+                                        <span class="text-xl font-bold text-green-600">P70</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sandwich -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Sandwich</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pork Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Pork Sisig</h4>
+                                        <span class="text-xl font-bold text-green-600">P119</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sizzling Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Sizzling Sisig (For 2 Pax)</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+<!-- Quesadilla -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Quesadilla</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pork Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Pork Sisig</h4>
+                                        <span class="text-xl font-bold text-green-600">P119</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sizzling Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Sizzling Sisig (For 2 Pax)</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+<!-- Burger -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Burger</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pork Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Pork Sisig</h4>
+                                        <span class="text-xl font-bold text-green-600">P119</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sizzling Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Sizzling Sisig (For 2 Pax)</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+<!-- Snack Trays -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Snack Trays</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pork Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Pork Sisig</h4>
+                                        <span class="text-xl font-bold text-green-600">P119</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sizzling Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Sizzling Sisig (For 2 Pax)</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+<!-- All-Day Breakfast -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">All-Day Breakfast</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pork Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Pork Sisig</h4>
+                                        <span class="text-xl font-bold text-green-600">P119</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sizzling Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Sizzling Sisig (For 2 Pax)</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rice Meals -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Rice Meals</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Pork Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Pork Sisig</h4>
+                                        <span class="text-xl font-bold text-green-600">P119</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://placehold.co/80x80/E2E8F0/1A202C?text=Photo+Soon" alt="Sizzling Sisig" class="menu-item-image">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <h4 class="text-lg font-medium">Sizzling Sisig (For 2 Pax)</h4>
+                                        <span class="text-xl font-bold text-green-600">P249</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 text-sm mt-12 md:mt-16">
+            <p>&copy; 2025 Mithi Cafe. All rights reserved.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
